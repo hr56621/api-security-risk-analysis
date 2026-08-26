@@ -31,9 +31,15 @@ This demonstrates the API correctly rejects a request for a resource that does n
 - Further security hardening should include authentication/authorization where required, input validation, rate limiting, secure error handling, and monitoring.
 
 ## Evidence
-- `Postman_GET_posts_1_200_OK.png` — successful endpoint test.
-- `Postman_GET_posts_9999_404_Not_Found.png` — invalid resource test.
-- `API-Security-Risk-Analysis-Task-3.pdf` — detailed report.
+
+### Successful endpoint — 200 OK
+![Postman 200 OK](Postman_GET_posts_1_200_OK.png)
+
+### Invalid endpoint — 404 Not Found
+![Postman 404 Not Found](Postman_GET_posts_9999_404_Not_Found.png)
+
+### Detailed Report
+[API Security Risk Analysis Report](Harsh_Raj_API_Security_Risk_Analysis_Task_3.pdf)
 
 ## Conclusion
 The tested endpoints behaved as expected for valid and invalid resource requests. The assessment provides a basic API security testing record and identifies recommended controls for production APIs.
